@@ -186,6 +186,14 @@ summary {
     gap: 0.5rem;
   }
 }
+@media (min-width: 49.01rem) {
+  html:not([style*="--lsc-text-scale: 1.5"]):not([style*="--lsc-text-scale: 2"]) ol {
+    grid-template-columns: repeat(6,minmax(0,1fr));
+  }
+  ol li {grid-column: span 2;}
+  ol li:nth-child(-n+2) {grid-column: span 3;}
+  html[style*="--lsc-text-scale: 1.5"] ol li,html[style*="--lsc-text-scale: 2"] ol li {grid-column:auto}
+}
 html[style*="--lsc-text-scale: 1.5"] ol,
 html[style*="--lsc-text-scale: 2"] ol {
   grid-template-columns: 100%;

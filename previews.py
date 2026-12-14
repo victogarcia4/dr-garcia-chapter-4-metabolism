@@ -1,7 +1,7 @@
 from pathlib import Path
 import subprocess,sys
 root=Path(__file__).resolve().parent
-for lesson,slug,t in [('Metabolism','cellular-respiration',43),('Fermentation','fermentation',5),('DNA versus RNA','dna-versus-rna',114.1),('Protein Synthesis','protein-synthesis',122)]:
+for lesson,slug,t in [('Metabolism','cellular-respiration',43),('Fermentation','fermentation',5),('DNA versus RNA','dna-versus-rna',114.1),('DNA Replication','dna-replication',98),('Protein Synthesis','protein-synthesis',122)]:
     program="""
 import movie as m,sys
 from PIL import Image
